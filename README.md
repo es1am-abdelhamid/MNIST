@@ -2,7 +2,7 @@
 
 # MNIST Digit Classifier 🧠
 
-**Author:** Eslam Abdelhamid OR Eslam A.Abd El-Razek  
+**Author:** Eslam A. Abd El-Razek  
 **Author Contact:** eslamelshick@gmail.com
 
 ---
